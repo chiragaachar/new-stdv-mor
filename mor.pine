@@ -13,7 +13,7 @@ tzMode = input.string("New York (Auto DST)", "Timezone Mode",
 string tz = tzMode == "New York (Auto DST)" ? "America/New_York" :
      tzMode == "GMT-4 (Fixed)" ? "GMT-4" : "GMT-5"
 
-orSession = input.session("0001-0029:1234567",
+orSession = input.session("0001-0030:1234567",
      "Midnight Opening Range", group="Time Settings")
 
 showOnlyToday = input.bool(true, "Show Only Current Day (Erase Previous)",
